@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.snippin" path="/org/gnome/shell/extensions/snippin/">
+    <key name="trigger" type="as">
+      <default>['F2']</default>
+      <summary>SnipPin 截图快捷键</summary>
+      <description>按下该快捷键开始截图。默认 F2，避免与 Snipaste 的 F1 冲突。</description>
+    </key>
+  </schema>
+</schemalist>

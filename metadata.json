@@ -1,0 +1,9 @@
+{
+  "uuid": "snippin@victoryi",
+  "name": "SnipPin 截图钉屏",
+  "description": "GNOME Wayland 原生截图 / 钉屏 / 标注（矩形、椭圆、箭头、文字）/ OCR。直接调用合成器截图接口，不经过 xdg-desktop-portal。",
+  "shell-version": ["50"],
+  "version": 2,
+  "settings-schema": "org.gnome.shell.extensions.snippin",
+  "url": "https://github.com/victor-yi/snippin"
+}
